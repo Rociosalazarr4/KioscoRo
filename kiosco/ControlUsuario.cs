@@ -3,64 +3,84 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Security.Cryptography;
 using System.Text;
+using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
 namespace kiosco
 {
     public class ControlUsuario
     {
-
+        //sirve para registrar, actualizar o  borrar usuarios
         public string ctrlRegistroUsuarios(Usuario user)
         {
             ModeloUsuarios modelo = new ModeloUsuarios();
             string rta = "";
-            if ((string.IsNullOrEmpty(user.UsuarioNombre)) ||
-            (string.IsNullOrEmpty(user.Password)) ||
-            (string.IsNullOrEmpty(user.PasswordConfirma)) ||
-            (user.IdTipo < 0) ||
-            (string.IsNullOrEmpty(user.Nombre)))
+
+            if (string.IsNullOrEmpty(user.UsuarioNombre) ||
+                string.IsNullOrEmpty(user.Password) ||
+                string.IsNullOrEmpty(user.PasswordConfirma) ||
+                user.IdTipo == 0 ||
+                string.IsNullOrEmpty(user.Nombre))
+                
+            {
                 rta = "Datos incompletos";
+            }
             else
             {
                 if (user.Password == user.PasswordConfirma)
                 {
-                    if (modelo.existeUsuario(user))
+                    if (modelo.ExisteUsuario(user))
                     {
-                        rta = "¡El nombre de usuario " + user.UsuarioNombre + " no está disponible!";
+                        rta = $"¡El nombre de usuario {user.UsuarioNombre} no está disponible!";
                     }
                     else
                     {
-
                         user.Password = generarSHA1(user.Password);
-
-                        if (modelo.registrarUsuario(user))
+                        if (modelo.RegistrarUsuario(user))
+                        {
                             rta = "¡Alta exitosa!";
+                        }
                         else
+                        {
                             rta = "¡Error inesperado!";
+                        }
                     }
                 }
                 else
-                    rta = "¡Las contraseñas no coinciden";
-            }
-            return rta;
-        }
-        public string ctrlEliminarUsuario(int idUser)
-        {
-            ModeloUsuarios modelo = new ModeloUsuarios();
-            string rta = "";
-            if (idUser <= 0)
-                rta = "ID de usuario inválido";
-            else
-            {
-                if (modelo.eliminarUsuario(idUser))
-                    rta = "¡Usuario eliminado exitosamente!";
-                else
-                    rta = "¡No se pudo eliminar el usuario!";
+                {
+                    rta = "¡Las contraseñas no coinciden!";
+                }
             }
 
             return rta;
         }
-        private string generarSHA1(string cadena)
+
+
+
+        public Usuario usuarioValido(Usuario u)
+        {
+            ModeloLogin m = new ModeloLogin();
+
+            // Validaciones básicas
+            if (string.IsNullOrEmpty(u.Nombre) || string.IsNullOrEmpty(u.Password))
+                return null;
+
+            Usuario usuarioEncontrado = m.buscarUsuario(u);
+
+            if (usuarioEncontrado != null)
+            {
+                // Comparar contraseña y correo
+                if (usuarioEncontrado.Password == u.Password )
+                    return usuarioEncontrado;
+            }
+
+            return null;
+        }
+
+       
+    
+
+    private string generarSHA1(string cadena)
         {
             UTF8Encoding enc = new UTF8Encoding();
             byte[] data = enc.GetBytes(cadena);

@@ -13,29 +13,49 @@ namespace kiosco
         private string usuario;
         private string password;
         private string passwordConfirma;
-        private string correo;
         private string nombre;
         private int idTipo;
-        public Usuario() { }
+        private int dni;         
 
-        public Usuario(string name, string pass, string correo)
+        public  Usuario() { }//lo genero vacio despues se carga
+
+        public Usuario(string name, string pass,int dni)
         {
             Nombre = name;
             Password = pass;
-            Correo = correo;
+            Dni = dni;
+           
         }
 
 
         public int Id { get => id; set => id = value; }
         public string UsuarioNombre { get => usuario; set => usuario = value; }
-        public string Correo { get => correo; set => correo = value; }
+        public int Dni { get => dni; set => dni = value; }
         public string Password { get => password; set => password = value; }
         public string PasswordConfirma
         {
             get => passwordConfirma; set =>
             passwordConfirma = value;
         }
+      
         public string Nombre { get => nombre; set => nombre = value; }
         public int IdTipo { get => idTipo; set => idTipo = value; }
+
+
+
+
+
+        //  Propiedades estáticas para guardar el usuario actual (sesión)
+        public static int IdActual { get; set; }
+        public static string NombreActual { get; set; }
+        public static int DniActual { get; set; }
+
+
+
+
+
+
+
+
     }
 }

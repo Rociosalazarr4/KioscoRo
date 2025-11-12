@@ -6,6 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using MySql.Data.MySqlClient;
+using System.Windows.Forms;
 
 namespace kiosco
 {
@@ -18,7 +19,7 @@ namespace kiosco
         private String sql = "";
         private MySqlCommand comando;
         private MySqlDataReader reader;
-        public bool existeUsuario(Usuario user)
+        public bool ExisteUsuario(Usuario user)
         {
             bool rta = false;
             miConexion = new Conexion();
@@ -36,20 +37,20 @@ namespace kiosco
 
 
 
-        public bool registrarUsuario(Usuario user)
+        public bool RegistrarUsuario(Usuario user)
         {
             miConexion = new Conexion();
             conectar = miConexion.getConexion();
             conectar.Open();
-            sql = "INSERT INTO usuario (ID, Nombre, Correo, idTipoUser, Contraseña) " +
-           "VALUES (@ID, @Nombre, @Correo, @idTipoUser, @Contraseña)";
+            sql = "INSERT INTO usuario (Nombre, idTipoUser, Contraseña,dni) " +
+           "VALUES (@Nombre, @idTipoUser, @Contraseña,@dni)";
              MySqlCommand comando = new MySqlCommand(sql, conectar);
              comando.Parameters.AddWithValue("@ID", null);
              comando.Parameters.AddWithValue("@Nombre", user.Nombre);
-             comando.Parameters.AddWithValue("@Correo", user.Correo);
              comando.Parameters.AddWithValue("@idTipoUser", user.IdTipo);     
              comando.Parameters.AddWithValue("@Contraseña", user.Password);
-           
+            comando.Parameters.AddWithValue("@dni", user.Dni);
+
             int tuplas = comando.ExecuteNonQuery();
             conectar.Close();
             if (tuplas > 0)
@@ -58,30 +59,26 @@ namespace kiosco
                 return false;
         }
 
-        public DataTable obtenerUsuarios()
-        {
-            Conexion miConexion = new Conexion();
-            MySqlConnection conectar = miConexion.getConexion();
-            conectar.Open();
+         public DataTable ObtenerUsuarios()
+         {
+             Conexion miConexion = new Conexion();
+             MySqlConnection conectar = miConexion.getConexion();
+             conectar.Open();
+            //lo que se ve en el ddatagrid
+             string sql = "SELECT u.ID, concat(u.Nombre,'--', u.dni) as Socio, tp.Rol as 'Tipo usuario' " +
+                          "FROM usuario u INNER JOIN tipousuario tp ON u.idTipoUser = tp.ID";
 
+             MySqlCommand comando = new MySqlCommand(sql, conectar);
+             MySqlDataAdapter adapter = new MySqlDataAdapter(comando);
 
-            //rol de tipousuario
-            string sql = "Select concat(u.Nombre,'-', u.Correo) as Socio, tp.Rol as 'Tipo usuario' " +
-                         "from usuario u INNER JOIN tipousuario tp ON u.idTipoUser=tp.ID";
+             DataTable tabla = new DataTable();
+             adapter.Fill(tabla);
+             conectar.Close();
 
-            MySqlCommand comando = new MySqlCommand(sql, conectar);
-            MySqlDataAdapter adapter = new MySqlDataAdapter(comando);
-            adapter.SelectCommand = comando;
-
-            DataTable tabla = new DataTable();
-            tabla.Locale = System.Globalization.CultureInfo.InvariantCulture;
-            //llenar la fila
-            adapter.Fill(tabla);
-            //cerrar la conexión
-            conectar.Close();
-            return tabla;
-        }
-        public DataTable obtenerTipos()
+             return tabla;
+         }
+       
+        public DataTable ObtenerTipos()
         {
             miConexion = new Conexion();
             conectar = miConexion.getConexion();
@@ -93,23 +90,33 @@ namespace kiosco
             adapter.Fill(dt);
             return dt;
         }
-        public bool eliminarUsuario(int idUser)
+        public bool EliminarUsuario(int id)
         {
-            miConexion = new Conexion();
-            conectar = miConexion.getConexion();
-            conectar.Open();
+            bool resultado = false;
+            try
+            {
+                miConexion = new Conexion();
+                conectar = miConexion.getConexion();
+                conectar.Open();
 
-            sql = "DELETE FROM usuarios WHERE tipousuario = @idUser";
-            MySqlCommand comando = new MySqlCommand(sql, conectar);
-            comando.Parameters.AddWithValue("@idUser", idUser);
+                string query = "DELETE FROM usuario WHERE ID = @id";
+                MySqlCommand cmd = new MySqlCommand(query, conectar);
+                cmd.Parameters.AddWithValue("@id", id);
 
-            int tuplas = comando.ExecuteNonQuery();
-            conectar.Close();
+                int filas = cmd.ExecuteNonQuery();
+                resultado = filas > 0;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al eliminar usuario: " + ex.Message);
+            }
+            finally
+            {
+                if (conectar != null && conectar.State == ConnectionState.Open)
+                    conectar.Close();
+            }
 
-            if (tuplas > 0)
-                return true;   // se borró un registro
-            else
-                return false;  // no se borró nada
+            return resultado;
         }
     }
 }

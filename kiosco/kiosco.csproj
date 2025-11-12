@@ -98,14 +98,40 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Cliente.cs" />
+    <Compile Include="Compra.cs" />
     <Compile Include="Conexion.cs" />
+    <Compile Include="ControlCliente.cs" />
+    <Compile Include="ControlCT.cs" />
     <Compile Include="ControlLogin.cs" />
+    <Compile Include="ControlMovimiento.cs" />
+    <Compile Include="ControlProducto.cs" />
     <Compile Include="ControlUsuario.cs" />
+    <Compile Include="ControlVenta.cs" />
+    <Compile Include="CuentaCorriente.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCliente.Designer.cs">
+      <DependentUpon>FormCliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormCompra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormCompra.Designer.cs">
+      <DependentUpon>FormCompra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormConsulta_cta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormConsulta_cta.Designer.cs">
+      <DependentUpon>FormConsulta_cta.cs</DependentUpon>
     </Compile>
     <Compile Include="FormPrincipal.cs">
       <SubType>Form</SubType>
@@ -113,34 +139,79 @@
     <Compile Include="FormPrincipal.Designer.cs">
       <DependentUpon>FormPrincipal.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormProducto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProducto.Designer.cs">
+      <DependentUpon>FormProducto.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProveedor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProveedor.Designer.cs">
+      <DependentUpon>FormProveedor.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormRegistro.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="FormRegistro.Designer.cs">
       <DependentUpon>FormRegistro.cs</DependentUpon>
     </Compile>
-    <Compile Include="FormResponsables.cs">
+    <Compile Include="FormRegistroCT.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FormResponsables.Designer.cs">
-      <DependentUpon>FormResponsables.cs</DependentUpon>
+    <Compile Include="FormRegistroCT.Designer.cs">
+      <DependentUpon>FormRegistroCT.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormVenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormVenta.Designer.cs">
+      <DependentUpon>FormVenta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModeloCliente.cs" />
+    <Compile Include="ModeloCompra.cs" />
+    <Compile Include="ModeloCuentaCorriente.cs" />
     <Compile Include="ModeloLogin.cs" />
+    <Compile Include="ModeloMovimiento.cs" />
+    <Compile Include="ModeloProducto.cs" />
     <Compile Include="ModeloUsuarios.cs" />
+    <Compile Include="ModeloVenta.cs" />
+    <Compile Include="Movimiento.cs" />
+    <Compile Include="Producto.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Usuario.cs" />
+    <Compile Include="Venta.cs" />
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCliente.resx">
+      <DependentUpon>FormCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormCompra.resx">
+      <DependentUpon>FormCompra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConsulta_cta.resx">
+      <DependentUpon>FormConsulta_cta.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormPrincipal.resx">
       <DependentUpon>FormPrincipal.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FormProducto.resx">
+      <DependentUpon>FormProducto.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProveedor.resx">
+      <DependentUpon>FormProveedor.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FormRegistro.resx">
       <DependentUpon>FormRegistro.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FormResponsables.resx">
-      <DependentUpon>FormResponsables.cs</DependentUpon>
+    <EmbeddedResource Include="FormRegistroCT.resx">
+      <DependentUpon>FormRegistroCT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormVenta.resx">
+      <DependentUpon>FormVenta.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -210,6 +281,69 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\ingreso.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\limpieza.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\12.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\51.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\13.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\14.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\6.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\15.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nuevo1.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nuevo2.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nuevo3.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nuevo31.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cuenta-corriente.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\formcuentacorriente.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\producto.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\registrro_cuenta_corriente.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TACHO.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TACHO1.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kiosco.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kiosco1.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\proveedor.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kiosco2.PNG" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

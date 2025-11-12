@@ -31,7 +31,8 @@ namespace kiosco
                         usuarioResultante.Id = int.Parse(reader["ID"].ToString());
                         usuarioResultante.Nombre = reader["Nombre"].ToString();
                         usuarioResultante.Password = reader["Contraseña"].ToString();
-                        usuarioResultante.Correo = reader["Correo"].ToString();
+                        usuarioResultante.Dni = int.Parse(reader["dni"].ToString());
+                       
                         usuarioResultante.IdTipo = int.Parse(reader["idTipoUser"].ToString());
                     }
                 }

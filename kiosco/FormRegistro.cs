@@ -23,8 +23,9 @@ namespace kiosco
         private void cargarDataGrid()
         {
             dataGridView1.DataSource = null;
+            //se va a mostrar a modelousuarios
              ModeloUsuarios m = new ModeloUsuarios();
-             dataGridView1.DataSource = m.obtenerUsuarios();
+             dataGridView1.DataSource = m.ObtenerUsuarios();
              dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.DisplayedCells;
             
         }
@@ -47,7 +48,7 @@ namespace kiosco
                 comboTipos.ValueMember = "ID";//de la tabla aassi estaba
                 comboTipos.DisplayMember = "Rol";//de la tabla aasi estaba
                 ModeloUsuarios m = new ModeloUsuarios();
-                comboTipos.DataSource = m.obtenerTipos();
+                comboTipos.DataSource = m.ObtenerTipos();
             }
             catch (Exception ex)
             {
@@ -75,7 +76,7 @@ namespace kiosco
             txt_contrasena.Text = "";
             txt_confirmar_contrasena.Text = "";
             comboTipos.Text = "";
-            txt_correo.Text = "";
+            txt_dni.Text = "";
         }
 
         private void btn_registrar_Click(object sender, EventArgs e)
@@ -88,7 +89,19 @@ namespace kiosco
                 user.IdTipo = int.Parse(comboTipos.SelectedValue.ToString());
                 user.Password = txt_contrasena.Text;
                 user.PasswordConfirma = txt_confirmar_contrasena.Text;
-                user.Correo = txt_correo.Text;
+
+                // Verificar que el DNI contenga solo números
+                if (!int.TryParse(txt_dni.Text, out int dniValido))
+                {
+                    MessageBox.Show("El DNI debe contener solo números (sin puntos ni letras).",
+                                    "Error de formato",
+                                    MessageBoxButtons.OK,
+                                    MessageBoxIcon.Warning);
+                    return; // Detiene el registro
+                }
+
+                user.Dni = dniValido;
+               
                 ControlUsuario control = new ControlUsuario();
                 MessageBox.Show(
                     control.ctrlRegistroUsuarios(user),
@@ -125,21 +138,26 @@ namespace kiosco
 
         private void btn_borrar_usuario_Click(object sender, EventArgs e)
         {
-            try
-            {
-                // Supongamos que el id viene de la fila seleccionada del DataGridView
-                int idUser = Convert.ToInt32(dataGridView1.CurrentRow.Cells["ID"].Value);
+               if (dataGridView1.CurrentRow != null)
+                {
+                    int id = Convert.ToInt32(dataGridView1.CurrentRow.Cells["ID"].Value);
 
-                ControlUsuario control = new ControlUsuario();
-                MessageBox.Show(control.ctrlEliminarUsuario(idUser),
-                    "Control de usuarios", MessageBoxButtons.OK, MessageBoxIcon.Information);
-
-                cargarDataGrid(); // refresca la grilla después de borrar
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Error: " + ex.Message);
-            }
+                    ModeloUsuarios modelo = new ModeloUsuarios();
+                    if (modelo.EliminarUsuario(id))
+                    {
+                        MessageBox.Show("Usuario eliminado correctamente.");
+                        cargarDataGrid(); // Recarga los datos para que desaparezca de la tabla
+                    }
+                    else
+                    {
+                        MessageBox.Show("No se pudo eliminar el usuario.");
+                    }
+                }
+                else
+                {
+                    MessageBox.Show("Seleccioná un usuario para eliminar.");
+                }
+            
         }
 
         private void pictureBox1_Click(object sender, EventArgs e)
@@ -148,6 +166,16 @@ namespace kiosco
         }
 
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txt_dni_TextChanged(object sender, EventArgs e)
         {
 
         }

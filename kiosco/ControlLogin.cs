@@ -10,43 +10,32 @@ namespace kiosco
 {
     public class ControlLogin
     {
-        public bool usuarioValido(Usuario u)
+
+       //sirve para validar usuarios al iniciar sesión
+
+        public Usuario usuarioValido(Usuario u)
         {
             ModeloLogin m = new ModeloLogin();
 
             // Validaciones básicas
-            if (string.IsNullOrEmpty(u.Nombre) || string.IsNullOrEmpty(u.Password) || !correoValido(u.Correo))
+            if (string.IsNullOrEmpty(u.Nombre) || string.IsNullOrEmpty(u.Password) || u.Dni <=0 || u.Dni.ToString().Length !=8)
             {
-                return false;
-
+                return null;
             }
+
 
             Usuario usuarioEncontrado = m.buscarUsuario(u);
 
             if (usuarioEncontrado != null)
             {
                 // Comparar la contraseña encriptada
-                if (usuarioEncontrado.Password == (u.Password))
-                    return true;
+                if (usuarioEncontrado.Password == u.Password && usuarioEncontrado.Dni==u.Dni )
+                    return usuarioEncontrado;
             }
 
-            if (usuarioEncontrado != null)
-            {
-                // Comparar la contraseña encriptada
-                if (usuarioEncontrado.Correo == (u.Correo))
-                    return true;
-            }
-            return false;
+            return null;
         }
-        private bool correoValido(string correo)
-        {
-            if (string.IsNullOrEmpty(correo))
-                return false;
-
-            // Regex básica para email
-            string patron = @"^[^@\s]+@[^@\s]+\.[^@\s]+$";
-            return Regex.IsMatch(correo, patron);
-        }
+       
 
 
         private string generarEncriptacionSHA1(string cadena)//incripta contraseña
