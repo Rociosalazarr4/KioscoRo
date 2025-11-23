@@ -1,0 +1,255 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="kiosco.Cliente" Collapsed="true">
+    <Position X="7" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAABAAQAAACEAAAAgAAAAAAAAAAAAAAAAgAAAAI=</HashCode>
+      <FileName>Cliente.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="kiosco.Compra" Collapsed="true">
+    <Position X="10.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEIQAAQAEAAEAAAEAAAAAAGAAQAAAAEAgAgAEIAA=</HashCode>
+      <FileName>Compra.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="cuit_proveedor" />
+      <Field Name="idUsuario" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.Conexion" Collapsed="true">
+    <Position X="10" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAEBAAAAAAAEAAAAABAAAAAAAAgABAAA=</HashCode>
+      <FileName>Conexion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="kiosco.CuentaCorriente" Collapsed="true">
+    <Position X="6.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAIAAAQAAAAISAEAAAAACAAAAAAAIAAAACEAA=</HashCode>
+      <FileName>CuentaCorriente.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="dni_cliente" />
+      <Field Name="id_usuario" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.DetalleCompra" Collapsed="true">
+    <Position X="4" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAIUEAAAEAAAAAADAAAAAAAFAAAAACAAAAgAAEAA=</HashCode>
+      <FileName>DetalleCompra.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="nro_compra" />
+      <Field Name="nro_factura" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.DetalleVenta" Collapsed="true">
+    <Position X="4" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAAIEAAAAAAAgACAAAAAAEAAEAAAAACAAAAwAAAAA=</HashCode>
+      <FileName>DetalleVenta.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="codigo_producto" />
+      <Field Name="nro_factura" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.Venta" Collapsed="true">
+    <Position X="1.25" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIQAAQAEAAEACIkAAAAAAGAAAAAAAIAgAgAEIAA=</HashCode>
+      <FileName>Venta.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="dniCliente" />
+      <Field Name="nro_factura" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.Usuario" Collapsed="true">
+    <Position X="1.25" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAECAAABAAQCAADEBAAAgAAAAAAACAQCAAQAAgAEAgA=</HashCode>
+      <FileName>Usuario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="kiosco.Proveedor" Collapsed="true">
+    <Position X="1.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAQAAAAAAQAACAEAAAgAAAAAAAAAAAAAAAAgAAAEI=</HashCode>
+      <FileName>Proveedor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="kiosco.Program" Collapsed="true">
+    <Position X="4" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="kiosco.Producto" Collapsed="true">
+    <Position X="8.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAEQAABACAAAAggAIEgAQCAAAEAACAAQAAAAE=</HashCode>
+      <FileName>Producto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="kiosco.ModeloCliente" Collapsed="true">
+    <Position X="10" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEEAAAACAAAAAAAEAAAAigAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>ModeloCliente.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="kiosco.ModeloCompra" Collapsed="true">
+    <Position X="6.5" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAFAEAACQAAAIAAEAAAAAMAAAAAAAAAAgBABAAAQIAA=</HashCode>
+      <FileName>ModeloCompra.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miConexion" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.ModeloCuentaCorriente" Collapsed="true">
+    <Position X="10" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEEAAACAAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAACA=</HashCode>
+      <FileName>ModeloCuentaCorriente.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="kiosco.ModeloDetalleCompra" Collapsed="true">
+    <Position X="4" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAECEAADAAAAAAAEAAAAAEACAAAAAAAAgAAAAAAQAAA=</HashCode>
+      <FileName>ModeloDetalleCompra.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miConexion" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.ModeloDetalleVenta" Collapsed="true">
+    <Position X="1" Y="5.75" Width="1.5" />
+    <AssociationLine Name="miConexion" Type="kiosco.Conexion">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="1.352" Y="7.15" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AgEAEAACAAAAAAAEAAAAAEAAAAAQAAAAgAAAAAAQAAA=</HashCode>
+      <FileName>ModeloDetalleVenta.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miConexion" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.ModeloLogin" Collapsed="true">
+    <Position X="10" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIEAEAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAQAAA=</HashCode>
+      <FileName>ModeloLogin.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miConexion" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.ModeloMovimiento" Collapsed="true">
+    <Position X="7" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEQEAgCAQAAAAAAAAEAAEAAAQAAAAABABAAAAAQgAA=</HashCode>
+      <FileName>ModeloMovimiento.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miConexion" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.ModeloProducto" Collapsed="true">
+    <Position X="4" Y="1.75" Width="1.5" />
+    <AssociationLine Name="miConexion" Type="kiosco.Conexion">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="3.544" Y="1.47" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAEAEARCAABAAAAEAIAAAEAAAABAAAAAgBAAAAAQAQA=</HashCode>
+      <FileName>ModeloProducto.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miConexion" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.ModeloProveedor" Collapsed="true">
+    <Position X="1.25" Y="1.75" Width="1.5" />
+    <AssociationLine Name="miConexion" Type="kiosco.Conexion">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="1.402" Y="4.581" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAEAEAACAAAAAAAAEQAAAEAAAAQAAAAAAAAAAAAQAAA=</HashCode>
+      <FileName>ModeloProveedor.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miConexion" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.ModeloUsuarios" Collapsed="true">
+    <Position X="1" Y="7.25" Width="1.5" />
+    <AssociationLine Name="miConexion" Type="kiosco.Conexion">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="2.364" Y="6.989" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAEAEAACAACAIAAAAAAACEAAAAAAAAAAAAAAAAAQQQA=</HashCode>
+      <FileName>ModeloUsuarios.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miConexion" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.ModeloVenta" Collapsed="true">
+    <Position X="4.25" Y="7.25" Width="1.5" />
+    <AssociationLine Name="miConexion" Type="kiosco.Conexion">
+      <MemberNameLabel ManuallyPlaced="true">
+        <Position X="4.097" Y="-2.021" />
+      </MemberNameLabel>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>ABEAEAAKAgAAAAAAAAAAEEAAAAAAAEAAABAAAAAQAAA=</HashCode>
+      <FileName>ModeloVenta.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="miConexion" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="kiosco.Movimiento" Collapsed="true">
+    <Position X="6.5" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAQQAAQEEAAAEAAAABAAAAAAAQAAAAEAAAEAA=</HashCode>
+      <FileName>Movimiento.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="nro_cuenta" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="MySql.Data.MySqlClient.MySqlConnection" Collapsed="true">
+    <Position X="13.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="System.String" Collapsed="true">
+    <Position X="13.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Struct Name="System.Int32" Collapsed="true">
+    <Position X="10.5" Y="7.25" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Struct>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

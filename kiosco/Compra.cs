@@ -6,44 +6,39 @@ using System.Threading.Tasks;
 
 namespace kiosco
 {
-    internal class Compra
+    public class Compra
     {
-        private int nro_factura;
-        private string forma_pago;
-        private DateTime fecha;
-        private decimal iva;
-        private decimal precio_cobro;
-        private decimal precio_neto;
-        private int cuit_proveedor;
-        private int idUsuario;
+         private int nro_factura;
+            private DateTime fecha;
+            private int idUsuario;
+            private decimal iva;
+            private decimal precio_cobro;
+            private decimal precio_neto;
+            private string cuit_proveedor;
+            private decimal total;
 
+            public Compra() { }
 
-        public Compra() { }
+            public Compra(int nroFactura, DateTime fecha, int idUsuario, decimal iva, decimal precioCobro, decimal precioNeto, string cuitproveedor, decimal total)
+            {
+                NroFactura = nroFactura;
+                Fecha = fecha;
+                IdUsuario = idUsuario;
+                Iva = iva;
+                PrecioCobro = precioCobro;
+                PrecioNeto = precioNeto;
+                CuitProveedor = cuitproveedor;
+                Total = total;
+            }
 
-
-        public Compra(int nroFactura, string formaPago, DateTime fecha, decimal iva, decimal precioCobro, decimal precioNeto, int cuitproveedor, int idUsuario)
-        {
-            NroFactura = nroFactura;
-            FormaPago = formaPago;
-            Fecha = fecha;
-            Iva = iva;
-            PrecioCobro = precioCobro;
-            PrecioNeto = precioNeto;
-            CuitProveedor = cuitproveedor;
-            IdUsuario = idUsuario;
+            public int NroFactura { get => nro_factura; set => nro_factura = value; }
+            public DateTime Fecha { get => fecha; set => fecha = value; }
+            public int IdUsuario { get => idUsuario; set => idUsuario = value; }
+            public decimal Iva { get => iva; set => iva = value; }
+            public decimal PrecioCobro { get => precio_cobro; set => precio_cobro = value; }
+            public decimal PrecioNeto { get => precio_neto; set => precio_neto = value; }
+            public string CuitProveedor { get => cuit_proveedor; set => cuit_proveedor = value; }
+            public decimal Total { get => total; set => total = value; }
         }
 
-        // Propiedades
-        public int NroFactura { get => nro_factura; set => nro_factura = value; }
-        public string FormaPago { get => forma_pago; set => forma_pago = value; }
-        public DateTime Fecha { get => fecha; set => fecha = value; }
-        public decimal Iva { get => iva; set => iva = value; }
-        public decimal PrecioCobro { get => precio_cobro; set => precio_cobro = value; }
-        public decimal PrecioNeto { get => precio_neto; set => precio_neto = value; }
-        public int CuitProveedor { get => cuit_proveedor; set => cuit_proveedor = value; }
-        public int IdUsuario { get => idUsuario; set => idUsuario = value; }
-
-
     }
-}
-

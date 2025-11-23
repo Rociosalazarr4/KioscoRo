@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace kiosco
 {
@@ -14,7 +15,7 @@ namespace kiosco
     {
         public FormVenta()
         {
-           
+
             this.ControlBox = false;
             InitializeComponent();
             CargarClientesEnComboBox();
@@ -39,7 +40,7 @@ namespace kiosco
 
         private void lbl_precio_neto_Click(object sender, EventArgs e)
         {
-           
+
         }
 
         private void Btn_registrar_Click(object sender, EventArgs e)
@@ -53,10 +54,11 @@ namespace kiosco
                 vta.Iva = decimal.Parse(txt_iva.Text);
                 vta.PrecioCobro = decimal.Parse(txt_precio_cobro.Text);
                 vta.PrecioNeto = decimal.Parse(lbl_precio_neto.Text);
+
                 vta.IdUsuario = Usuario.IdActual;
 
 
-                // 🔹 Capturar el cliente seleccionado
+                //  Capturar el cliente seleccionado
 
                 vta.DniCliente = Convert.ToInt32(CBox_dni_cliente.SelectedValue);
 
@@ -67,7 +69,7 @@ namespace kiosco
                 string mensaje = control.ctrlRegistrarVenta(vta);
                 MessageBox.Show(mensaje, "Registro de ventas", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                // 🔹 Actualizar el DataGrid
+                //  Actualizar el DataGrid
                 CargarVentas();
             }
             catch (Exception ex)
@@ -75,7 +77,7 @@ namespace kiosco
                 MessageBox.Show("Error:" + ex.Message);
             }
         }
-        
+
 
         private void CargarClientesEnComboBox()
         {
@@ -97,21 +99,7 @@ namespace kiosco
 
         private void CBox_dni_cliente_SelectedIndexChanged(object sender, EventArgs e)
         {
-            /*if (CBox_dni_cliente.SelectedValue != null)
-            {
-                try
-                {
 
-                    int dniSeleccionado = Convert.ToInt32(CBox_dni_cliente.SelectedValue); // ✅ capturamos el DNI del ComboBox
-                    ModeloVenta modeloventa = new ModeloVenta();
-                    DataTable venta = modeloventa.ObtenerDniCliente(dniSeleccionado);
-                    dataGridView1.DataSource = venta; // ✅ mostramos las ventas del cliente
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show("Error al cargar ventas del cliente: " + ex.Message);
-                }
-            }*/
 
             if (CBox_dni_cliente.SelectedItem != null)
             {
@@ -138,7 +126,7 @@ namespace kiosco
             CalcularPrecioNeto();
         }
 
-        
+
         private void CalcularPrecioNeto()
         {
             if (decimal.TryParse(txt_precio_cobro.Text, out decimal precioCobrado) &&
@@ -157,7 +145,7 @@ namespace kiosco
         {
             if (dataGridView1.CurrentRow != null)
             {
-                int nrofac= Convert.ToInt32(dataGridView1.CurrentRow.Cells["nro_factura"].Value);
+                int nrofac = Convert.ToInt32(dataGridView1.CurrentRow.Cells["nro_factura"].Value);
                 ModeloVenta m = new ModeloVenta();
 
                 if (m.EliminarVenta(nrofac))
@@ -175,6 +163,30 @@ namespace kiosco
                 MessageBox.Show("selecciona un cliente para eliminar");
             }
         }
+
+        private void Btn_cancelar_Click(object sender, EventArgs e)
+        {
+            txt_iva.Text = "";
+            txt_precio_cobro.Text = "";
+            // Configuramos los ComboBox para que no se pueda escribir
+            cmb_forma_pago.DropDownStyle = ComboBoxStyle.DropDownList;
+            CBox_dni_cliente.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmb_forma_pago.SelectedIndex = -1;
+            CBox_dni_cliente.SelectedIndex = -1;
+        }
+
+        private void cmb_forma_pago_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btn_detalle_venta_Click(object sender, EventArgs e)
+        {
+            FormDetalleVenta dtaventa = new FormDetalleVenta();
+            dtaventa.Show();
+
+
+        }
     }
- }
-    
+
+}

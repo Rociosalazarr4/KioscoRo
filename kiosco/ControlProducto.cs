@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace kiosco
 {
-    internal class ControlProducto
+    public class ControlProducto
     {
         public string ctrlRegistrarProducto(Producto p)
         {

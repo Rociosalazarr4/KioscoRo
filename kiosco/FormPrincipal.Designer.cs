@@ -56,7 +56,7 @@
             this.btn_compras.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.btn_compras.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_compras.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btn_compras.Location = new System.Drawing.Point(222, 228);
+            this.btn_compras.Location = new System.Drawing.Point(343, 226);
             this.btn_compras.Name = "btn_compras";
             this.btn_compras.Size = new System.Drawing.Size(213, 47);
             this.btn_compras.TabIndex = 20;
@@ -69,7 +69,7 @@
             this.btn_productos.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.btn_productos.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_productos.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btn_productos.Location = new System.Drawing.Point(13, 226);
+            this.btn_productos.Location = new System.Drawing.Point(43, 224);
             this.btn_productos.Name = "btn_productos";
             this.btn_productos.Size = new System.Drawing.Size(203, 49);
             this.btn_productos.TabIndex = 19;
@@ -82,7 +82,7 @@
             this.btn_ventas.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.btn_ventas.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_ventas.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btn_ventas.Location = new System.Drawing.Point(222, 119);
+            this.btn_ventas.Location = new System.Drawing.Point(343, 117);
             this.btn_ventas.Name = "btn_ventas";
             this.btn_ventas.Size = new System.Drawing.Size(213, 48);
             this.btn_ventas.TabIndex = 18;
@@ -95,7 +95,7 @@
             this.btn_cliente.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.btn_cliente.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_cliente.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btn_cliente.Location = new System.Drawing.Point(13, 173);
+            this.btn_cliente.Location = new System.Drawing.Point(43, 171);
             this.btn_cliente.Name = "btn_cliente";
             this.btn_cliente.Size = new System.Drawing.Size(203, 47);
             this.btn_cliente.TabIndex = 17;
@@ -108,7 +108,7 @@
             this.btn_proveedor.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.btn_proveedor.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_proveedor.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btn_proveedor.Location = new System.Drawing.Point(13, 282);
+            this.btn_proveedor.Location = new System.Drawing.Point(43, 280);
             this.btn_proveedor.Name = "btn_proveedor";
             this.btn_proveedor.Size = new System.Drawing.Size(203, 54);
             this.btn_proveedor.TabIndex = 16;
@@ -121,7 +121,7 @@
             this.btn_usuario.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.btn_usuario.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_usuario.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btn_usuario.Location = new System.Drawing.Point(13, 119);
+            this.btn_usuario.Location = new System.Drawing.Point(43, 117);
             this.btn_usuario.Name = "btn_usuario";
             this.btn_usuario.Size = new System.Drawing.Size(203, 48);
             this.btn_usuario.TabIndex = 15;
@@ -134,7 +134,7 @@
             this.consulta_ct.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.consulta_ct.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.consulta_ct.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.consulta_ct.Location = new System.Drawing.Point(222, 173);
+            this.consulta_ct.Location = new System.Drawing.Point(343, 171);
             this.consulta_ct.Name = "consulta_ct";
             this.consulta_ct.Size = new System.Drawing.Size(213, 47);
             this.consulta_ct.TabIndex = 22;

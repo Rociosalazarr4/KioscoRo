@@ -22,9 +22,6 @@ namespace kiosco
                 conectar.Open();
 
 
-
-
-
                 string sqlVerificar = "SELECT COUNT(*) FROM cuentacorriente WHERE DniCliente = @DniCliente";
                 MySqlCommand cmdVerificar = new MySqlCommand(sqlVerificar, conectar);
                 cmdVerificar.Parameters.AddWithValue("@DniCliente", c.DniCliente);
@@ -51,7 +48,7 @@ namespace kiosco
                 cmd.Parameters.AddWithValue("@fecha_creacion", c.FechaCreacion);
                 cmd.Parameters.AddWithValue("@DniCliente", c.DniCliente);
                 cmd.Parameters.AddWithValue("@saldo", c.Saldo);
-                cmd.Parameters.AddWithValue("@saldo_maximo", c.Saldo_Maximo);
+                cmd.Parameters.AddWithValue("@saldo_maximo", c.SaldoMaximo);
                 cmd.Parameters.AddWithValue("@id_usuario", c.IdUsuario);
               
                 int filas = cmd.ExecuteNonQuery();

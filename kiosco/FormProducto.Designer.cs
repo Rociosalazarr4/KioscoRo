@@ -53,6 +53,8 @@
             this.txt_stock_minimo = new System.Windows.Forms.TextBox();
             this.dataGridView_productos = new System.Windows.Forms.DataGridView();
             this.txt_precio_venta = new System.Windows.Forms.TextBox();
+            this.label1 = new System.Windows.Forms.Label();
+            this.txt_buscar_producto = new System.Windows.Forms.TextBox();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
@@ -108,6 +110,7 @@
             this.btn_borrar_cliente.Text = "Borrar Producto";
             this.btn_borrar_cliente.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.btn_borrar_cliente.UseVisualStyleBackColor = false;
+            this.btn_borrar_cliente.Click += new System.EventHandler(this.btn_borrar_cliente_Click);
             // 
             // pictureBox1
             // 
@@ -282,10 +285,11 @@
             // dataGridView_productos
             // 
             this.dataGridView_productos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView_productos.Location = new System.Drawing.Point(269, 6);
+            this.dataGridView_productos.Location = new System.Drawing.Point(258, 97);
             this.dataGridView_productos.Name = "dataGridView_productos";
-            this.dataGridView_productos.Size = new System.Drawing.Size(565, 356);
+            this.dataGridView_productos.Size = new System.Drawing.Size(565, 263);
             this.dataGridView_productos.TabIndex = 71;
+            this.dataGridView_productos.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView_productos_CellContentClick);
             // 
             // txt_precio_venta
             // 
@@ -294,6 +298,24 @@
             this.txt_precio_venta.Size = new System.Drawing.Size(100, 20);
             this.txt_precio_venta.TabIndex = 72;
             // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(289, 59);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(147, 20);
+            this.label1.TabIndex = 73;
+            this.label1.Text = "Buscar Producto:";
+            // 
+            // txt_buscar_producto
+            // 
+            this.txt_buscar_producto.Location = new System.Drawing.Point(451, 61);
+            this.txt_buscar_producto.Name = "txt_buscar_producto";
+            this.txt_buscar_producto.Size = new System.Drawing.Size(186, 20);
+            this.txt_buscar_producto.TabIndex = 74;
+            this.txt_buscar_producto.TextChanged += new System.EventHandler(this.txt_buscar_producto_TextChanged);
+            // 
             // FormProducto
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -301,6 +323,8 @@
             this.BackgroundImage = global::kiosco.Properties.Resources.producto;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(835, 450);
+            this.Controls.Add(this.txt_buscar_producto);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.txt_precio_venta);
             this.Controls.Add(this.dataGridView_productos);
             this.Controls.Add(this.txt_stock_minimo);
@@ -367,5 +391,7 @@
         private System.Windows.Forms.TextBox txt_stock_minimo;
         private System.Windows.Forms.DataGridView dataGridView_productos;
         private System.Windows.Forms.TextBox txt_precio_venta;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.TextBox txt_buscar_producto;
     }
 }

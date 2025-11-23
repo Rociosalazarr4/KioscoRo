@@ -71,9 +71,9 @@ namespace kiosco
             {
                 miConexion = new Conexion();
                 string sql = "SELECT * FROM movimiento";
-         
+
                 conectar.Open();
-                
+
 
 
                 MySqlCommand comando = new MySqlCommand(sql, conectar);
@@ -97,9 +97,128 @@ namespace kiosco
 
 
         }
+        public bool EliminarProducto(int producto)
+        {
+            try
+            {
+                miConexion = new Conexion();
+                conectar = miConexion.getConexion();
+                conectar.Open();
+
+                string sql = "DELETE FROM producto WHERE codigo = @codigo";
+                MySqlCommand cmd = new MySqlCommand(sql, conectar);
+                cmd.Parameters.AddWithValue("@codigo", producto);
+
+                int filas = cmd.ExecuteNonQuery();
+                return filas > 0;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al eliminar producto: " + ex.Message);
+                return false;
+            }
+            finally
+            {
+                if (conectar != null && conectar.State == ConnectionState.Open)
+                    conectar.Close();
+            }
 
 
 
+        }
+        public DataTable ObtenerNroFacturas()
+        {
+            miConexion = new Conexion();
+            conectar = miConexion.getConexion();
+            conectar.Open();
+
+            string sql = "SELECT nro_factura FROM compra";
+            MySqlCommand comando = new MySqlCommand(sql, conectar);
+            MySqlDataAdapter adapter = new MySqlDataAdapter(comando);
+            DataTable tabla = new DataTable();
+            adapter.Fill(tabla);
+            conectar.Close();
+            return tabla;
+        }
+        public DataTable ObtenerCodigos()
+        {
+            miConexion = new Conexion();
+            conectar = miConexion.getConexion();
+            conectar.Open();
+
+            string sql = "SELECT codigo FROM producto";
+            MySqlCommand comando = new MySqlCommand(sql, conectar);
+            MySqlDataAdapter adapter = new MySqlDataAdapter(comando);
+
+            DataTable tabla = new DataTable();
+            adapter.Fill(tabla);
+
+            conectar.Close();
+            return tabla;
+        }
+
+
+        public Producto ObtenerProductoPorCodigo(int codigo)
+        {
+            Producto p = null;
+
+            Conexion miConexion = new Conexion();
+            MySqlConnection con = miConexion.getConexion();
+            con.Open();
+
+            string sql = "SELECT codigo, nombre, stock_actual, stock_minimo FROM producto WHERE codigo = @codigo";
+            MySqlCommand cmd = new MySqlCommand(sql, con);
+            cmd.Parameters.AddWithValue("@codigo", codigo);
+
+            MySqlDataReader dr = cmd.ExecuteReader();
+
+            if (dr.Read())
+            {
+                p = new Producto();
+                p.Codigo = dr.GetInt32("codigo");
+                p.Nombre = dr.GetString("nombre");
+                p.StockActual = dr.GetInt32("stock_actual");
+                p.StockMinimo = dr.GetInt32("stock_minimo");
+            }
+
+            con.Close();
+            return p;
+        }
+        public bool ActualizarStock(int codigo, int nuevoStock)
+        {
+            Conexion miConexion = new Conexion();
+            MySqlConnection con = miConexion.getConexion();
+            con.Open();
+
+            string sql = "UPDATE producto SET stock_actual = @stock WHERE codigo = @codigo";
+            MySqlCommand cmd = new MySqlCommand(sql, con);
+
+            cmd.Parameters.AddWithValue("@stock", nuevoStock);
+            cmd.Parameters.AddWithValue("@codigo", codigo);
+
+            int filas = cmd.ExecuteNonQuery();
+            con.Close();
+
+            return filas > 0;
+        }
+        public DataTable FiltrarProductos(string texto)
+        {
+            miConexion = new Conexion();
+            conectar = miConexion.getConexion();
+            conectar.Open();
+
+            string sql = "SELECT * FROM producto WHERE nombre LIKE @txt OR codigo LIKE @txt";
+
+            MySqlCommand comando = new MySqlCommand(sql, conectar);
+            comando.Parameters.AddWithValue("@txt", "%" + texto + "%");
+
+            MySqlDataAdapter adapter = new MySqlDataAdapter(comando);
+            DataTable tabla = new DataTable();
+            adapter.Fill(tabla);
+
+            conectar.Close();
+            return tabla;
+        }
 
     }
 }

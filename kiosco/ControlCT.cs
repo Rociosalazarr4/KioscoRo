@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace kiosco
 {
-    internal class ControlCT
+    public class ControlCT
     {
         public string ctrlRegistrarCT(CuentaCorriente cta)
         {
@@ -16,7 +16,7 @@ namespace kiosco
             if (cta.DniCliente <= 0)
                 return "Debe ingresar un DNI válido.";
 
-            if (cta.Saldo < 0 || cta.Saldo_Maximo < 0)
+            if (cta.Saldo < 0 || cta.SaldoMaximo < 0)
                 return "Saldo y Saldo Máximo no pueden ser negativos.";
 
             // Intentar registrar

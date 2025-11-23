@@ -32,16 +32,13 @@ namespace kiosco
         private void CargarClientes()
         {
             ModeloCliente m = new ModeloCliente();
-            dataGridView1.DataSource = m.obtenerClientesParaCombo();
-            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.DisplayedCells;
+            DataGridView1.DataSource = m.obtenerClientesParaCombo();
+            DataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.DisplayedCells;
         }
 
-        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
-        {
-            
-        }
+       
 
-        private void btn_cancelar_Click(object sender, EventArgs e)
+        private void Btn_cancelar_Click(object sender, EventArgs e)
         {
             //no borra los datos, campos del formulario de la bd sino los de la pantalla
             txt_nombre.Text = "";
@@ -50,22 +47,73 @@ namespace kiosco
             txt_dni.Text = "";
         }
         
-        private void btn_salir_Click(object sender, EventArgs e)
+        private void Btn_salir_Click(object sender, EventArgs e)
         {
             this.Close();
         }
 
-        private void btn_borrar_cliente_Click(object sender, EventArgs e)
+
+
+      
+    
+
+    private void Btn_registro_ct_Click(object sender, EventArgs e)
         {
-            if(dataGridView1.CurrentRow !=null)
+            FormRegistroCT cliente = new FormRegistroCT();
+            cliente.ShowDialog(); //es coomo el show
+        }
+
+       
+
+        
+
+        
+        
+    
+
+        private void Btn_cancelar_Click_1(object sender, EventArgs e)
+        {
+            txt_apellido.Text = "";
+            txt_telefono.Text = "";
+            txt_dni.Text = "";
+            txt_nombre.Text = "";
+        }
+
+        private void Btn_salir_Click_1(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void pictureBox4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Btn_Borrar_Cliente_Click_1(object sender, EventArgs e)
+        {
+            if (DataGridView1.CurrentRow != null)
             {
-                int dni = Convert.ToInt32(dataGridView1.CurrentRow.Cells["dni"].Value);
-                ModeloCliente m = new ModeloCliente();
-                
-                if(m.eliminarCliente(dni))
+                // Tomamos el DNI del cliente seleccionado
+                int dni = Convert.ToInt32(DataGridView1.CurrentRow.Cells["dni"].Value);
+
+                // Instanciamos los modelos
+                ModeloCuentaCorriente mct = new ModeloCuentaCorriente();
+                ModeloCliente mcli = new ModeloCliente();
+
+                // Verificamos si tiene cuentas corrientes
+                DataTable cuentas = mcli.ObtenerCuentaCorrientePorDni(dni);
+
+                if (cuentas.Rows.Count > 0)
+                {
+                    MessageBox.Show("Primero debes borrar la cuenta corriente del cliente antes de eliminarlo.");
+                    return; // no continúa con el borrado
+                }
+
+                // Si no tiene cuentas, se puede borrar
+                if (mcli.EliminarCliente(dni))
                 {
                     MessageBox.Show("Cliente eliminado correctamente");
-                    CargarClientes();
+                    CargarClientes(); // refresca el DataGrid
                 }
                 else
                 {
@@ -74,56 +122,59 @@ namespace kiosco
             }
             else
             {
-                MessageBox.Show("selecciona un cliente para eliminar");
+                MessageBox.Show("Selecciona un cliente para eliminar");
             }
         }
 
-        private void btn_registrar_Click(object sender, EventArgs e)
+        private void Btn_registrar_Click_1(object sender, EventArgs e)
         {
-
-
-            int dni = int.Parse(txt_dni.Text);
-            ModeloCliente m = new ModeloCliente();
-            if (m.existeDni(dni))
+            try
             {
-                MessageBox.Show("Este DNI ya está registrado como cliente.");
-                return;
-            }
 
-            Cliente c = new Cliente();
-            c.Dni = int.Parse(txt_dni.Text);
-            c.Nombre = txt_nombre.Text;
-            c.Apellido= txt_apellido.Text;
-            c.Telefono = txt_telefono.Text;
+                ModeloCliente m = new ModeloCliente();
 
-            
+                // VALIDAR DNI
+                if (!int.TryParse(txt_dni.Text, out int dni))
+                {
+                    MessageBox.Show("El DNI debe contener solo números.",
+                                    "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    return;
+                }
 
-            if(m.registrarCliente(c))
-            {
-                MessageBox.Show("cliente registrado correctamente");
+                if (m.existeDni(dni))
+                {
+                    MessageBox.Show("Este DNI ya está registrado como cliente.");
+                    return;
+                }
+
+
+
+                // CREAR OBJETO
+                Cliente c = new Cliente();
+                c.Dni = dni;
+                c.Nombre = txt_nombre.Text.Trim();
+                c.Apellido = txt_apellido.Text.Trim();
+                c.Telefono = txt_telefono.Text.Trim();
+
+                // REGISTRAR DESDE EL CONTROL
+                ControlCliente control = new ControlCliente();
+                string rta = control.CtrlRegistrarCliente(c);
+
+                MessageBox.Show(rta, "Control de Clientes", MessageBoxButtons.OK);
+
                 CargarClientes();
             }
-            else
+            catch (Exception ex)
             {
-                MessageBox.Show("error al registrar cliente");
+
+                MessageBox.Show(ex.Message);
             }
-          
         }
 
-        private void btn_registro_ct_Click(object sender, EventArgs e)
+        private void btn_registro_ct_Click_1(object sender, EventArgs e)
         {
-            FormRegistroCT cliente = new FormRegistroCT();
-            cliente.ShowDialog(); //es coomo el show
-        }
-
-        private void txt_dni_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void txt_telefono_TextChanged(object sender, EventArgs e)
-        {
-
+            FormRegistroCT registroct = new FormRegistroCT();
+            registroct.Show();
         }
     }
 }

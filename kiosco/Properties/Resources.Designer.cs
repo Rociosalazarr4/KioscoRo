@@ -243,6 +243,26 @@ namespace kiosco.Properties {
         /// <summary>
         ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap detalle {
+            get {
+                object obj = ResourceManager.GetObject("detalle", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap detalles {
+            get {
+                object obj = ResourceManager.GetObject("detalles", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Diseño_sin_título__3__1_ {
             get {
                 object obj = ResourceManager.GetObject("Diseño sin título (3)(1)", resourceCulture);
@@ -256,6 +276,16 @@ namespace kiosco.Properties {
         internal static System.Drawing.Bitmap formcuentacorriente {
             get {
                 object obj = ResourceManager.GetObject("formcuentacorriente", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap ico {
+            get {
+                object obj = ResourceManager.GetObject("ico", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

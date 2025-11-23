@@ -15,6 +15,7 @@ namespace kiosco
         public FormProducto()
         {
             InitializeComponent();
+            this.ControlBox = false;
         }
 
         private void FormProducto_Load(object sender, EventArgs e)
@@ -49,6 +50,7 @@ namespace kiosco
             txt_stock_maximo.Text = "";
             txt_stock_actual.Text = "";
             txt_stock_minimo.Text = "";
+            txt_buscar_producto.Text = "";
 
         }
 
@@ -65,12 +67,12 @@ namespace kiosco
 
                 pdt.Codigo = int.Parse(txt_codigo.Text);
                 pdt.Nombre = txt_nombre.Text;
-                pdt.PrecioCosto = double.Parse(txt_precio_costo.Text);
-                pdt.PrecioCompra_Actual = double.Parse(txt_precio_compra.Text);
-                pdt.StockMaximo = double.Parse(txt_stock_maximo.Text);
-                pdt.PrecioVenta = double.Parse(txt_precio_venta.Text);
-                pdt.StockActual = double.Parse(txt_stock_actual.Text);
-                pdt.StockMinimo = double.Parse(txt_stock_minimo.Text);
+                pdt.PrecioCosto = decimal.Parse(txt_precio_costo.Text);
+                pdt.PrecioCompra_Actual = decimal.Parse(txt_precio_compra.Text);
+                pdt.StockMaximo = int.Parse(txt_stock_maximo.Text);
+                pdt.PrecioVenta = int.Parse(txt_precio_venta.Text);
+                pdt.StockActual = int.Parse(txt_stock_actual.Text);
+                pdt.StockMinimo = int.Parse(txt_stock_minimo.Text);
 
 
 
@@ -88,5 +90,51 @@ namespace kiosco
                 MessageBox.Show("Error:" + ex.Message);
             }
         }
+
+        private void btn_borrar_cliente_Click(object sender, EventArgs e)
+        {
+            if (dataGridView_productos.CurrentRow != null)
+            {
+                int codigo = Convert.ToInt32(dataGridView_productos.CurrentRow.Cells["codigo"].Value);
+
+                ModeloProducto p = new ModeloProducto();
+
+                if (p.EliminarProducto(codigo))
+                {
+                    MessageBox.Show("Proveedor eliminado correctamente");
+                    CargarProducto();   // refresca la tabla
+                }
+                else
+                {
+                    MessageBox.Show("Error al eliminar proveedor");
+                }
+            }
+            else
+            {
+                MessageBox.Show("Selecciona un proveedor para eliminar");
+            }
+        }
+
+        private void dataGridView_productos_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        
+       
+        private void txt_buscar_producto_TextChanged(object sender, EventArgs e)
+        {
+            ModeloProducto m = new ModeloProducto();
+            string texto = txt_buscar_producto.Text.Trim();
+
+            if (texto == "")
+            {
+                CargarProducto();
+                return;
+            }
+
+            dataGridView_productos.DataSource = m.FiltrarProductos(texto);
+        }
     }
+    
 }

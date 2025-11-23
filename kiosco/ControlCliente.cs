@@ -9,7 +9,7 @@ namespace kiosco
     public class ControlCliente
     {
 
-        public string ctrlRegistrarCliente(Cliente c)
+        public string CtrlRegistrarCliente(Cliente c)
         {
             ModeloCliente modelo = new ModeloCliente();
             

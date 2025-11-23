@@ -10,12 +10,12 @@ namespace kiosco
     {
         private int codigo;
         private string nombre;
-        private double preciocosto;
-        private double preciocompra;
-        private double stockmaximo;
-        private double precioventa;
-        private double stockactual;
-        private double stockminimo;
+        private decimal preciocosto;
+        private decimal preciocompra;
+        private int stockmaximo;
+        private  decimal precioventa;
+        private int stockactual;
+        private int stockminimo;
 
         //primero empiezan en privado
 
@@ -23,7 +23,7 @@ namespace kiosco
         public Producto() { }
 
         //depues la propiedad publica
-        public Producto(int codigo, string nombre, double preciocosto, double preciocompra_actual, double stockmaximo, double precioventa, double stockactual, double stockminimo)
+        public Producto(int codigo, string nombre, decimal preciocosto, decimal preciocompra_actual, int stockmaximo, decimal precioventa, int stockactual, int stockminimo)
         {
             Codigo= codigo;
             Nombre = nombre;
@@ -43,12 +43,12 @@ namespace kiosco
 
         public int Codigo{ get; set; }
         public string Nombre { get; set; }
-        public double PrecioCosto { get; set; }
-        public double PrecioCompra_Actual { get; set; }
-        public double StockMaximo { get; set; }
-        public double PrecioVenta { get; set; }
-        public double StockActual { get; set; }
-         public double StockMinimo { get; set; }
+        public decimal PrecioCosto { get; set; }
+        public decimal PrecioCompra_Actual { get; set; }
+        public int StockMaximo { get; set; }
+        public decimal PrecioVenta { get; set; }
+        public int StockActual { get; set; }
+         public int StockMinimo { get; set; }
 
 
 

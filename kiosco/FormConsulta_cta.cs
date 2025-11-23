@@ -49,7 +49,9 @@ namespace kiosco
         private void Btn_cancelar_Click(object sender, EventArgs e)
         {
             dateTimePicker1.Value = DateTime.Now;
-
+            
+            cmbnotransa.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbnotransa.SelectedIndex = -1;
             txt_descripcion.Text = "";
             txt_debe.Text = "";
             txt_haber.Text = "";

@@ -31,8 +31,8 @@ namespace kiosco
                 CuentaCorriente cta = new CuentaCorriente();
                 cta.FechaCreacion = DateTime.Now;
                 cta.DniCliente = int.Parse(txt_dni_cliente.Text);
-                cta.Saldo = float.Parse(txt_saldo.Text);
-                cta.Saldo_Maximo = float.Parse(txt_saldo_maximo.Text);
+                cta.Saldo = decimal.Parse(txt_saldo.Text);
+                cta.SaldoMaximo = decimal.Parse(txt_saldo_maximo.Text);
                 cta.IdUsuario = Usuario.IdActual;
                 ControlCT control = new ControlCT();
                 ModeloCuentaCorriente modelo = new ModeloCuentaCorriente();

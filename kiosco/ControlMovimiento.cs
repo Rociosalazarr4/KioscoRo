@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace kiosco
 {
-    internal class ControlMovimiento
+    public class ControlMovimiento
     {
         public string ctrlRegistrarMovimiento(Movimiento m)
         {

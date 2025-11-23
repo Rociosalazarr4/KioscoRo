@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace kiosco
 {
-    internal class ControlVenta
+    public class ControlVenta
     {
         public string ctrlRegistrarVenta(Venta vta)
         {
@@ -25,10 +25,6 @@ namespace kiosco
             else if (vta.PrecioCobro <= 0)
             {
                 rta = "Debe ingresar un precio cobrado válido.";
-            }
-            else if (vta.PrecioNeto < 0)
-            {
-                rta = "El precio neto no puede ser negativo.";
             }
             else
             {

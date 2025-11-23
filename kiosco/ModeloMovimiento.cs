@@ -1,4 +1,6 @@
 ﻿using MySql.Data.MySqlClient;
+using Mysqlx.Crud;
+using Mysqlx.Cursor;
 using System;
 using System.Collections.Generic;
 using System.Data;
@@ -30,7 +32,8 @@ namespace kiosco
                 miConexion = new Conexion();
                 conectar = miConexion.getConexion();
                 conectar.Open();
-                 string sql = "SELECT nro_cuenta, fecha, descripcion, debe, haber FROM movimiento WHERE nro_cuenta = @nroCuenta ORDER BY fecha DESC";
+                string sql = "SELECT nro_transaccion, nro_cuenta, fecha, descripcion, debe, haber FROM movimiento WHERE nro_cuenta = @nroCuenta ORDER BY fecha DESC";
+
 
 
                 MySqlCommand comando = new MySqlCommand(sql, conectar);
@@ -60,18 +63,15 @@ namespace kiosco
         // Registrar movimiento
         public bool RegistrarMovimiento(Movimiento m)
         {
-
             try
             {
-
-
                 miConexion = new Conexion();
                 conectar = miConexion.getConexion();
                 conectar.Open();
-                string sql = "INSERT INTO movimiento ( fecha, descripcion, debe, haber,nro_cuenta) " +
+
+                string sql = "INSERT INTO movimiento (fecha, descripcion, debe, haber, nro_cuenta) " +
                              "VALUES (@fecha, @descripcion, @debe, @haber, @nro_cuenta)";
 
-              
                 MySqlCommand cmd = new MySqlCommand(sql, conectar);
 
                 cmd.Parameters.AddWithValue("@fecha", m.Fecha);
@@ -79,24 +79,8 @@ namespace kiosco
                 cmd.Parameters.AddWithValue("@debe", m.Debe);
                 cmd.Parameters.AddWithValue("@haber", m.Haber);
                 cmd.Parameters.AddWithValue("@nro_cuenta", m.NroCuenta);
-                
+
                 int filas = cmd.ExecuteNonQuery();
-                conectar.Close();
-
-
-
-                // 2️⃣ Actualizar saldo de la cuenta corriente
-             /*   string sqlUpdate = "UPDATE cuentacorriente " +
-                                   "SET saldo = saldo + @haber - @debe " +
-                                   "WHERE nro_cuenta = @nro_cuenta";
-                MySqlCommand cmdUpdate = new MySqlCommand(sqlUpdate, conectar);
-                cmdUpdate.Parameters.AddWithValue("@haber", m.Haber);
-                cmdUpdate.Parameters.AddWithValue("@debe", m.Debe);
-                cmdUpdate.Parameters.AddWithValue("@nro_cuenta", m.NroCuenta);
-                cmdUpdate.ExecuteNonQuery();*/
-
-
-
                 return filas > 0;
             }
             catch (Exception ex)
@@ -104,7 +88,13 @@ namespace kiosco
                 MessageBox.Show("Error al registrar movimiento: " + ex.Message);
                 return false;
             }
+            finally
+            {
+                if (conectar != null && conectar.State == ConnectionState.Open)
+                    conectar.Close();
+            }
         }
+
         public DataTable ObtenerNroTransaccion()
         {
             miConexion = new Conexion();

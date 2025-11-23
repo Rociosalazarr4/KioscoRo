@@ -49,18 +49,21 @@
             this.CBox_dni_cliente = new System.Windows.Forms.ComboBox();
             this.btn_borrar_cliente = new System.Windows.Forms.Button();
             this.pictureBox4 = new System.Windows.Forms.PictureBox();
+            this.btn_detalle_venta = new System.Windows.Forms.Button();
+            this.pictureBox5 = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
             this.SuspendLayout();
             // 
             // Btn_salir
             // 
             this.Btn_salir.BackColor = System.Drawing.SystemColors.ButtonHighlight;
             this.Btn_salir.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Btn_salir.Location = new System.Drawing.Point(235, 366);
+            this.Btn_salir.Location = new System.Drawing.Point(208, 362);
             this.Btn_salir.Name = "Btn_salir";
             this.Btn_salir.Size = new System.Drawing.Size(139, 63);
             this.Btn_salir.TabIndex = 50;
@@ -72,7 +75,7 @@
             // 
             this.pictureBox2.BackgroundImage = global::kiosco.Properties.Resources._5;
             this.pictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox2.Location = new System.Drawing.Point(235, 366);
+            this.pictureBox2.Location = new System.Drawing.Point(208, 362);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(49, 63);
             this.pictureBox2.TabIndex = 55;
@@ -82,7 +85,7 @@
             // 
             this.Btn_registrar.BackColor = System.Drawing.SystemColors.ButtonHighlight;
             this.Btn_registrar.Font = new System.Drawing.Font("Microsoft Tai Le", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Btn_registrar.Location = new System.Drawing.Point(16, 365);
+            this.Btn_registrar.Location = new System.Drawing.Point(5, 361);
             this.Btn_registrar.Name = "Btn_registrar";
             this.Btn_registrar.Size = new System.Drawing.Size(197, 63);
             this.Btn_registrar.TabIndex = 57;
@@ -95,7 +98,7 @@
             // 
             this.pictureBox1.BackgroundImage = global::kiosco.Properties.Resources._111;
             this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox1.Location = new System.Drawing.Point(16, 365);
+            this.pictureBox1.Location = new System.Drawing.Point(5, 361);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(49, 63);
             this.pictureBox1.TabIndex = 58;
@@ -105,18 +108,19 @@
             // 
             this.Btn_cancelar.BackColor = System.Drawing.SystemColors.ButtonHighlight;
             this.Btn_cancelar.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Btn_cancelar.Location = new System.Drawing.Point(404, 365);
+            this.Btn_cancelar.Location = new System.Drawing.Point(353, 362);
             this.Btn_cancelar.Name = "Btn_cancelar";
             this.Btn_cancelar.Size = new System.Drawing.Size(169, 64);
             this.Btn_cancelar.TabIndex = 76;
             this.Btn_cancelar.Text = "Limpiar";
             this.Btn_cancelar.UseVisualStyleBackColor = false;
+            this.Btn_cancelar.Click += new System.EventHandler(this.Btn_cancelar_Click);
             // 
             // pictureBox3
             // 
             this.pictureBox3.BackgroundImage = global::kiosco.Properties.Resources.limpieza;
             this.pictureBox3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox3.Location = new System.Drawing.Point(404, 367);
+            this.pictureBox3.Location = new System.Drawing.Point(353, 360);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(51, 62);
             this.pictureBox3.TabIndex = 77;
@@ -132,6 +136,7 @@
             this.cmb_forma_pago.Name = "cmb_forma_pago";
             this.cmb_forma_pago.Size = new System.Drawing.Size(121, 21);
             this.cmb_forma_pago.TabIndex = 78;
+            this.cmb_forma_pago.SelectedIndexChanged += new System.EventHandler(this.cmb_forma_pago_SelectedIndexChanged);
             // 
             // label1
             // 
@@ -199,9 +204,9 @@
             // dataGridView1
             // 
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(404, 97);
+            this.dataGridView1.Location = new System.Drawing.Point(377, 87);
             this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.Size = new System.Drawing.Size(384, 125);
+            this.dataGridView1.Size = new System.Drawing.Size(384, 110);
             this.dataGridView1.TabIndex = 86;
             // 
             // label4
@@ -248,7 +253,7 @@
             // 
             this.btn_borrar_cliente.BackColor = System.Drawing.SystemColors.ButtonHighlight;
             this.btn_borrar_cliente.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_borrar_cliente.Location = new System.Drawing.Point(599, 361);
+            this.btn_borrar_cliente.Location = new System.Drawing.Point(528, 360);
             this.btn_borrar_cliente.Name = "btn_borrar_cliente";
             this.btn_borrar_cliente.Size = new System.Drawing.Size(151, 67);
             this.btn_borrar_cliente.TabIndex = 99;
@@ -261,11 +266,35 @@
             // 
             this.pictureBox4.BackgroundImage = global::kiosco.Properties.Resources.TACHO;
             this.pictureBox4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox4.Location = new System.Drawing.Point(599, 365);
+            this.pictureBox4.Location = new System.Drawing.Point(528, 364);
             this.pictureBox4.Name = "pictureBox4";
             this.pictureBox4.Size = new System.Drawing.Size(43, 58);
             this.pictureBox4.TabIndex = 100;
             this.pictureBox4.TabStop = false;
+            // 
+            // btn_detalle_venta
+            // 
+            this.btn_detalle_venta.BackColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.btn_detalle_venta.Font = new System.Drawing.Font("Microsoft Tai Le", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_detalle_venta.Location = new System.Drawing.Point(695, 361);
+            this.btn_detalle_venta.Name = "btn_detalle_venta";
+            this.btn_detalle_venta.Size = new System.Drawing.Size(161, 67);
+            this.btn_detalle_venta.TabIndex = 101;
+            this.btn_detalle_venta.Text = "Detalle venta";
+            this.btn_detalle_venta.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.btn_detalle_venta.UseVisualStyleBackColor = false;
+            this.btn_detalle_venta.Click += new System.EventHandler(this.btn_detalle_venta_Click);
+            // 
+            // pictureBox5
+            // 
+            this.pictureBox5.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.pictureBox5.Image = global::kiosco.Properties.Resources.detalle;
+            this.pictureBox5.Location = new System.Drawing.Point(695, 363);
+            this.pictureBox5.Name = "pictureBox5";
+            this.pictureBox5.Size = new System.Drawing.Size(41, 65);
+            this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox5.TabIndex = 102;
+            this.pictureBox5.TabStop = false;
             // 
             // FormVenta
             // 
@@ -273,7 +302,9 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = global::kiosco.Properties.Resources.kiosco;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(868, 450);
+            this.Controls.Add(this.pictureBox5);
+            this.Controls.Add(this.btn_detalle_venta);
             this.Controls.Add(this.pictureBox4);
             this.Controls.Add(this.btn_borrar_cliente);
             this.Controls.Add(this.CBox_dni_cliente);
@@ -304,6 +335,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -332,5 +364,7 @@
         private System.Windows.Forms.ComboBox CBox_dni_cliente;
         private System.Windows.Forms.Button btn_borrar_cliente;
         private System.Windows.Forms.PictureBox pictureBox4;
+        private System.Windows.Forms.Button btn_detalle_venta;
+        private System.Windows.Forms.PictureBox pictureBox5;
     }
 }

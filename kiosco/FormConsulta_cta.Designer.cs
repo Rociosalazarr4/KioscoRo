@@ -56,9 +56,9 @@
             // DataGridMovimientos
             // 
             this.DataGridMovimientos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.DataGridMovimientos.Location = new System.Drawing.Point(346, 5);
+            this.DataGridMovimientos.Location = new System.Drawing.Point(361, 102);
             this.DataGridMovimientos.Name = "DataGridMovimientos";
-            this.DataGridMovimientos.Size = new System.Drawing.Size(457, 352);
+            this.DataGridMovimientos.Size = new System.Drawing.Size(440, 230);
             this.DataGridMovimientos.TabIndex = 0;
             this.DataGridMovimientos.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DataGridMovimientos_CellContentClick);
             // 
@@ -119,7 +119,7 @@
             // 
             this.lbl_fecha.AutoSize = true;
             this.lbl_fecha.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_fecha.Location = new System.Drawing.Point(12, 127);
+            this.lbl_fecha.Location = new System.Drawing.Point(17, 140);
             this.lbl_fecha.Name = "lbl_fecha";
             this.lbl_fecha.Size = new System.Drawing.Size(64, 20);
             this.lbl_fecha.TabIndex = 58;
@@ -127,21 +127,21 @@
             // 
             // txt_debe
             // 
-            this.txt_debe.Location = new System.Drawing.Point(74, 159);
+            this.txt_debe.Location = new System.Drawing.Point(79, 172);
             this.txt_debe.Name = "txt_debe";
             this.txt_debe.Size = new System.Drawing.Size(100, 20);
             this.txt_debe.TabIndex = 67;
             // 
             // txt_haber
             // 
-            this.txt_haber.Location = new System.Drawing.Point(83, 199);
+            this.txt_haber.Location = new System.Drawing.Point(88, 212);
             this.txt_haber.Name = "txt_haber";
             this.txt_haber.Size = new System.Drawing.Size(100, 20);
             this.txt_haber.TabIndex = 68;
             // 
             // txt_descripcion
             // 
-            this.txt_descripcion.Location = new System.Drawing.Point(126, 240);
+            this.txt_descripcion.Location = new System.Drawing.Point(131, 253);
             this.txt_descripcion.Name = "txt_descripcion";
             this.txt_descripcion.Size = new System.Drawing.Size(196, 20);
             this.txt_descripcion.TabIndex = 69;
@@ -150,7 +150,7 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(11, 157);
+            this.label1.Location = new System.Drawing.Point(16, 170);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(57, 20);
             this.label1.TabIndex = 71;
@@ -160,7 +160,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(12, 238);
+            this.label2.Location = new System.Drawing.Point(17, 251);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(108, 20);
             this.label2.TabIndex = 72;
@@ -170,7 +170,7 @@
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(12, 197);
+            this.label7.Location = new System.Drawing.Point(17, 210);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(63, 20);
             this.label7.TabIndex = 73;
@@ -178,7 +178,7 @@
             // 
             // dateTimePicker1
             // 
-            this.dateTimePicker1.Location = new System.Drawing.Point(82, 126);
+            this.dateTimePicker1.Location = new System.Drawing.Point(87, 139);
             this.dateTimePicker1.Name = "dateTimePicker1";
             this.dateTimePicker1.Size = new System.Drawing.Size(200, 20);
             this.dateTimePicker1.TabIndex = 74;

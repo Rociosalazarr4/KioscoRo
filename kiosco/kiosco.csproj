@@ -102,13 +102,19 @@
     <Compile Include="Compra.cs" />
     <Compile Include="Conexion.cs" />
     <Compile Include="ControlCliente.cs" />
+    <Compile Include="ControlCompra.cs" />
     <Compile Include="ControlCT.cs" />
+    <Compile Include="ControlDetalleCompra.cs" />
+    <Compile Include="ControlDetalleVenta.cs" />
     <Compile Include="ControlLogin.cs" />
     <Compile Include="ControlMovimiento.cs" />
     <Compile Include="ControlProducto.cs" />
+    <Compile Include="ControlProveedor.cs" />
     <Compile Include="ControlUsuario.cs" />
     <Compile Include="ControlVenta.cs" />
     <Compile Include="CuentaCorriente.cs" />
+    <Compile Include="DetalleCompra.cs" />
+    <Compile Include="DetalleVenta.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -132,6 +138,18 @@
     </Compile>
     <Compile Include="FormConsulta_cta.Designer.cs">
       <DependentUpon>FormConsulta_cta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDetalleCompra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDetalleCompra.Designer.cs">
+      <DependentUpon>FormDetalleCompra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDetalleVenta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDetalleVenta.Designer.cs">
+      <DependentUpon>FormDetalleVenta.cs</DependentUpon>
     </Compile>
     <Compile Include="FormPrincipal.cs">
       <SubType>Form</SubType>
@@ -172,15 +190,19 @@
     <Compile Include="ModeloCliente.cs" />
     <Compile Include="ModeloCompra.cs" />
     <Compile Include="ModeloCuentaCorriente.cs" />
+    <Compile Include="ModeloDetalleCompra.cs" />
+    <Compile Include="ModeloDetalleVenta.cs" />
     <Compile Include="ModeloLogin.cs" />
     <Compile Include="ModeloMovimiento.cs" />
     <Compile Include="ModeloProducto.cs" />
+    <Compile Include="ModeloProveedor.cs" />
     <Compile Include="ModeloUsuarios.cs" />
     <Compile Include="ModeloVenta.cs" />
     <Compile Include="Movimiento.cs" />
     <Compile Include="Producto.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Proveedor.cs" />
     <Compile Include="Usuario.cs" />
     <Compile Include="Venta.cs" />
     <EmbeddedResource Include="Form1.resx">
@@ -194,6 +216,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormConsulta_cta.resx">
       <DependentUpon>FormConsulta_cta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDetalleCompra.resx">
+      <DependentUpon>FormDetalleCompra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDetalleVenta.resx">
+      <DependentUpon>FormDetalleVenta.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormPrincipal.resx">
       <DependentUpon>FormPrincipal.cs</DependentUpon>
@@ -223,6 +251,7 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <None Include="ClassDiagram1.cd" />
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
@@ -344,6 +373,15 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\kiosco2.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ico.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\detalles.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\detalle.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

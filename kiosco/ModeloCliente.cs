@@ -69,16 +69,25 @@ namespace kiosco
 
 
 
+        public DataTable ObtenerCuentaCorrientePorDni(int dni)
+        {
+            miConexion = new Conexion();
+            conectar = miConexion.getConexion();
+            conectar.Open();
 
+            string sql = "SELECT * FROM cuentacorriente WHERE DniCliente = @dni";
+            MySqlCommand cmd = new MySqlCommand(sql, conectar);
+            cmd.Parameters.AddWithValue("@dni", dni);
 
+            MySqlDataAdapter adapter = new MySqlDataAdapter(cmd);
+            DataTable tabla = new DataTable();
+            adapter.Fill(tabla);
 
+            conectar.Close();
+            return tabla;
+        }
 
-
-
-
-
-
-        public bool eliminarCliente(int Dni)
+        public bool EliminarCliente(int dni)
         {
             bool resultado = false;
             try
@@ -87,17 +96,14 @@ namespace kiosco
                 conectar = miConexion.getConexion();
                 conectar.Open();
 
-                string sql = "DELETE FROM cliente WHERE Dni = @dni";
-                MySqlCommand cmd = new MySqlCommand(@sql, conectar);
-                cmd.Parameters.AddWithValue("@dni", Dni);
+                string sql = "DELETE FROM cliente WHERE dni = @dni";
+                MySqlCommand cmd = new MySqlCommand(sql, conectar);
+                cmd.Parameters.AddWithValue("@dni", dni);
 
                 int filas = cmd.ExecuteNonQuery();
                 resultado = filas > 0;
-                conectar.Close();
-                return resultado;
-                
             }
-            catch(Exception ex) 
+            catch (Exception ex)
             {
                 MessageBox.Show("Error al eliminar cliente: " + ex.Message);
             }
@@ -108,6 +114,11 @@ namespace kiosco
             }
             return resultado;
         }
+
+
+      
+
+
     }
 
 }

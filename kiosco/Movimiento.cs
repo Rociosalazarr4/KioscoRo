@@ -8,7 +8,27 @@ namespace kiosco
 {
     public class Movimiento
     {
-        public int NroTransaccion { get; set; }
+
+
+        private int nro_cuenta;
+        private DateTime fecha;
+        private decimal debe;
+        private decimal haber;
+        private string descripcion;
+
+
+        public Movimiento() { }
+
+
+        public Movimiento(int nrocuenta, DateTime fecha, decimal debe, decimal haber, string descripcion)
+        {
+            NroCuenta = nrocuenta;
+            Fecha = fecha;
+            Debe = debe;
+            Haber = haber;
+            Descripcion = descripcion;
+        }
+
         public int NroCuenta { get; set; }
         public DateTime Fecha { get; set; }
         public decimal Debe { get; set; }

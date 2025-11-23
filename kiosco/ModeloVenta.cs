@@ -145,12 +145,29 @@ namespace kiosco
             return tabla;
         }
 
+        public DataTable ObtenerNroFacturas()
+        {
+            miConexion = new Conexion();
+            conectar = miConexion.getConexion();
+            conectar.Open();
+
+            string sql = "SELECT nro_factura FROM venta";
+
+            MySqlCommand cmd = new MySqlCommand(sql, conectar);
+            MySqlDataAdapter da = new MySqlDataAdapter(cmd);
+
+            DataTable tabla = new DataTable();
+            da.Fill(tabla);
+
+            conectar.Close();
+            return tabla;
+        }
 
 
 
-        
 
-          public bool EliminarVenta(int nrofacturaa)
+
+        public bool EliminarVenta(int nrofacturaa)
           {
             try
             {
