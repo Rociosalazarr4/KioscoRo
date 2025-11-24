@@ -3,59 +3,59 @@
   "WorkspaceRootPath": "C:\\Users\\Estudiante\\Desktop\\kiosco\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\formconsulta_cta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formconsulta_cta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\formregistroct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formregistroct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\formregistroct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formregistroct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\modelocuentacorriente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\modelocuentacorriente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\formventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\modeloventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\modeloventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\formdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\formregistroct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formregistroct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\formconsulta_cta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formconsulta_cta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\formconsulta_cta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formconsulta_cta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\formregistroct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formregistroct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\modelocuentacorriente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\modelocuentacorriente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\formventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\formdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\modelodetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\modelodetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\modelodetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\formdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\formdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\formventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\formventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\modelomovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\modelomovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\modelomovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\formconsulta_cta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\formconsulta_cta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\modelodetallecompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\modelodetallecompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|c:\\users\\estudiante\\desktop\\kiosco\\kiosco\\detallecompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\detallecompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9501EB74-620E-4E41-B38E-1DB18D17A4F1}|kiosco\\kiosco.csproj|solutionrelative:kiosco\\detallecompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -82,7 +82,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 13,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
@@ -120,8 +120,7 @@
               "ViewState": "AQIAAAYAAAAAAAAAAAAAABoAAAAoAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-22T19:16:39.185Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
@@ -134,8 +133,7 @@
               "ViewState": "AQIAAEkAAAAAAAAAAAAAAEkAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-22T19:18:45.73Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
@@ -152,7 +150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "ModeloMovimiento.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\ModeloMovimiento.cs",
               "RelativeDocumentMoniker": "kiosco\\ModeloMovimiento.cs",
@@ -161,12 +159,11 @@
               "ViewState": "AQIAABQAAAAAAAAAAAAAACIAAABhAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-23T14:32:19.587Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "FormDetalleVenta.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormDetalleVenta.cs",
               "RelativeDocumentMoniker": "kiosco\\FormDetalleVenta.cs",
@@ -175,37 +172,47 @@
               "ViewState": "AQIAAJ0AAAAAAAAAAAAAACcAAAB+AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-23T14:55:48.983Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FormRegistroCT.cs",
-              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormRegistroCT.cs",
-              "RelativeDocumentMoniker": "kiosco\\FormRegistroCT.cs",
-              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormRegistroCT.cs",
-              "RelativeToolTip": "kiosco\\FormRegistroCT.cs",
-              "ViewState": "AQIAAHEAAAAAAAAAAAAAABwAAAAMAAAA",
+              "DocumentIndex": 0,
+              "Title": "ModeloVenta.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\ModeloVenta.cs",
+              "RelativeDocumentMoniker": "kiosco\\ModeloVenta.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\ModeloVenta.cs",
+              "RelativeToolTip": "kiosco\\ModeloVenta.cs",
+              "ViewState": "AQIAAKIAAAAAAAAAAAAAALkAAAANAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T15:29:51.517Z",
+              "WhenOpened": "2025-11-23T15:16:56.076Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "FormRegistroCT.cs [Dise\u00F1o]",
+              "Title": "FormRegistroCT.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormRegistroCT.cs",
               "RelativeDocumentMoniker": "kiosco\\FormRegistroCT.cs",
-              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormRegistroCT.cs [Dise\u00F1o]",
-              "RelativeToolTip": "kiosco\\FormRegistroCT.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormRegistroCT.cs",
+              "RelativeToolTip": "kiosco\\FormRegistroCT.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAHgAAAAUAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T15:29:49.851Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2025-11-23T15:29:51.517Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
+              "Title": "FormConsulta_cta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormConsulta_cta.cs",
+              "RelativeDocumentMoniker": "kiosco\\FormConsulta_cta.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormConsulta_cta.cs [Dise\u00F1o]",
+              "RelativeToolTip": "kiosco\\FormConsulta_cta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T14:40:18.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "ModeloCuentaCorriente.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\ModeloCuentaCorriente.cs",
               "RelativeDocumentMoniker": "kiosco\\ModeloCuentaCorriente.cs",
@@ -213,25 +220,11 @@
               "RelativeToolTip": "kiosco\\ModeloCuentaCorriente.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAA/AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T15:29:36.033Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T15:29:36.033Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ModeloVenta.cs",
-              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\ModeloVenta.cs",
-              "RelativeDocumentMoniker": "kiosco\\ModeloVenta.cs",
-              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\ModeloVenta.cs",
-              "RelativeToolTip": "kiosco\\ModeloVenta.cs",
-              "ViewState": "AQIAAAEAAAAAAAAAAAAAAJ8AAAAbAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T15:16:56.076Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "ModeloDetalleVenta.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\ModeloDetalleVenta.cs",
               "RelativeDocumentMoniker": "kiosco\\ModeloDetalleVenta.cs",
@@ -239,12 +232,11 @@
               "RelativeToolTip": "kiosco\\ModeloDetalleVenta.cs",
               "ViewState": "AQIAAFcAAAAAAAAAAAAAADkAAAAtAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T15:01:59.379Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T15:01:59.379Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "FormVenta.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormVenta.cs",
               "RelativeDocumentMoniker": "kiosco\\FormVenta.cs",
@@ -252,57 +244,52 @@
               "RelativeToolTip": "kiosco\\FormVenta.cs",
               "ViewState": "AQIAADkAAAAAAAAAAAAAADwAAAATAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T15:02:41.672Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T15:02:41.672Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FormConsulta_cta.cs [Dise\u00F1o]",
+              "DocumentIndex": 3,
+              "Title": "FormConsulta_cta.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormConsulta_cta.cs",
               "RelativeDocumentMoniker": "kiosco\\FormConsulta_cta.cs",
-              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormConsulta_cta.cs [Dise\u00F1o]",
-              "RelativeToolTip": "kiosco\\FormConsulta_cta.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormConsulta_cta.cs",
+              "RelativeToolTip": "kiosco\\FormConsulta_cta.cs",
+              "ViewState": "AQIAAKIAAAAAAAAAAAAAADkAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T14:40:18.204Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2025-11-23T14:28:18.096Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 4,
+              "Title": "FormRegistroCT.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormRegistroCT.cs",
+              "RelativeDocumentMoniker": "kiosco\\FormRegistroCT.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormRegistroCT.cs [Dise\u00F1o]",
+              "RelativeToolTip": "kiosco\\FormRegistroCT.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T15:29:49.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "FormVenta.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormVenta.cs",
               "RelativeDocumentMoniker": "kiosco\\FormVenta.cs",
               "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormVenta.cs [Dise\u00F1o]",
               "RelativeToolTip": "kiosco\\FormVenta.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T15:02:40.634Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2025-11-23T15:02:40.634Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "FormDetalleVenta.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormDetalleVenta.cs",
               "RelativeDocumentMoniker": "kiosco\\FormDetalleVenta.cs",
               "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormDetalleVenta.cs [Dise\u00F1o]",
               "RelativeToolTip": "kiosco\\FormDetalleVenta.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T14:55:46.663Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "FormConsulta_cta.cs",
-              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormConsulta_cta.cs",
-              "RelativeDocumentMoniker": "kiosco\\FormConsulta_cta.cs",
-              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\kiosco\\kiosco\\FormConsulta_cta.cs",
-              "RelativeToolTip": "kiosco\\FormConsulta_cta.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-23T14:28:18.096Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-23T14:55:46.663Z"
             },
             {
               "$type": "Document",
